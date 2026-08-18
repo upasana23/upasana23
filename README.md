@@ -99,26 +99,3 @@ That's what draws me toward the intersection of:
 I'm particularly interested in building systems where users can give software meaningful permissions without giving up control.
 
 ---
-
-## 🏗️ How I Build
-
-```text
-IDEA
-  ↓
-PROTOTYPE
-  ↓
-BREAK IT
-  ↓
-DEBUG
-  ↓
-LEARN
-  ↓
-SHIP 🚀
-
-Your LinkedIn URL — replace the placeholder with your actual profile.
-Your exact hackathon claim — if "3× Winner/Podium" means three separate events, keep it. If it's a combination of wins/podiums, I'd phrase it more precisely so you don't accidentally overstate it.
-
-Also, your current GitHub profile has Orbivia and ARX Protocol pinned, which is good. For ETHMumbai, I'd change the pins to prioritize:
-
-ARX Protocol → Leash → InvoChain → Orbivia → AI/ML project
-
