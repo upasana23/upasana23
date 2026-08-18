@@ -73,19 +73,16 @@ I'm currently spending most of my time around:
 ## 📊 GitHub
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=upasana23&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=upasana23&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
-
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=upasana23&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=86400"
+    height="170"
+  />
+  
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=upasana23&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400"
+    height="170"
+  />
 </div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=upasana23&theme=tokyonight&hide_border=true" />
-
-</div>
-
 ---
 
 ## 🌱 What I'm Interested In
