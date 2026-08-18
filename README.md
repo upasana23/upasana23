@@ -151,5 +151,84 @@ Account Abstraction    ████████████████░░░
 Machine Learning       █████████████████░░░░
 Computer Vision        ███████████████░░░░░░
 Full-Stack Systems     ██████████████████░░░
+🔬 Current interests
 
+AI Agents · ERC-4337 · DeFi · RWA · Smart Contracts
+Computer Vision · NLP · Generative AI · Open Source
+
+🛠️ Tech Stack
+Languages
+<p> <img src="https://skillicons.dev/icons?i=c,java,python,js,ts,solidity,sql" /> </p>
+Web Development
+<p> <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,tailwind" /> </p>
+AI / ML
+<p> <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv" /> </p>
+Databases & Tools
+<p> <img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,git,github,vscode,figma" /> </p>
+📊 GitHub Activity
+<div align="center"> <img src="https://github-readme-stats.vercel.app/api?username=upasana23&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=upasana23&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/> </div> <br> <div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=upasana23&theme=tokyonight&hide_border=true" /> </div>
+📈 Contribution Graph
+<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=upasana23&theme=tokyo-night&hide_border=true" width="95%"/> </div>
+💻 Some GitHub Numbers
+<div align="center">
+🗂️ Repositories	⭐ Stars	📈 Contributions
+17+	12+	195+
+</div>
+
+Numbers above are based on my current GitHub profile and will naturally grow over time.
+
+🌐 Web3 Corner
+
+I'm particularly interested in the idea that applications can move beyond:
+
+"users interact with a platform"
+
+towards:
+
+"users own, verify and participate in the system."
+
+That's what pulled me toward:
+
+Smart contracts
+Account abstraction
+DeFi
+RWA
+Decentralized verification
+AI agents
+On-chain identity & permissions
+
+Still learning. Still experimenting. Still breaking things.
+
+💭 My Building Philosophy
+
+Don't just learn the technology. Build something with it.
+
+I don't expect to know everything before starting a project.
+
+I'd rather learn:
+
+→ build → break → debug → understand → rebuild
+
+than wait until I feel "ready."
+
+Every project teaches me something new, and every hackathon gives me another excuse to build something slightly crazier than the last.
+
+📫 Let's Connect
+<div align="center"> <a href="https://github.com/upasana23"> <img src="https://img.shields.io/badge/GitHub-upasana23-181717?style=for-the-badge&logo=github"/> </a> <a href="https://www.linkedin.com/"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/> </a> <a href="https://portfolio-seven-mu-79.vercel.app/"> <img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel"/> </a> </div>
+<div align="center">
+⚡ Building things that shouldn't work — until they do.
+
+AI/ML × Web3 × Full-Stack
+
+</div> ```
+One important thing before you paste it
+
+There are two things I'd change from the template before making it public:
+
+Your LinkedIn URL — replace the placeholder with your actual profile.
+Your exact hackathon claim — if "3× Winner/Podium" means three separate events, keep it. If it's a combination of wins/podiums, I'd phrase it more precisely so you don't accidentally overstate it.
+
+Also, your current GitHub profile has Orbivia and ARX Protocol pinned, which is good. For ETHMumbai, I'd change the pins to prioritize:
+
+ARX Protocol → Leash → InvoChain → Orbivia → AI/ML project
 
